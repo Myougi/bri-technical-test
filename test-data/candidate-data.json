@@ -1,0 +1,12 @@
+{
+  "firstName": "Muhammad",
+  "middleName": "Yogi",
+  "lastName": "Satu",
+  "vacancy": "QA Automation",
+  "email": "muh.yougi.one@gmail.com",
+  "contactNumber": "087784298239",
+  "resumePath": "test-data/dummy-resume.txt",
+  "keywords": "playwright, QA, testing, automation",
+  "notes": "This is a test candidate added via automation script.",
+  "consentToKeepData": true
+}
